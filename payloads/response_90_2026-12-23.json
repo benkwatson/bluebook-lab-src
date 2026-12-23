@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-12-23T10:00:00Z",
+  "email": "lab@example.com",
+  "data": {
+    "Trigger file for canary PRs": [
+      "Added so the pull_request paths filter (**/*.json) fires the moderation workflow."
+    ]
+  }
+}
