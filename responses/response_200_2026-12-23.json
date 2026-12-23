@@ -1,0 +1,9 @@
+{
+    "email":  "lab@example.com",
+    "timestamp":  "2026-12-23T12:00:00Z",
+    "data":  {
+                 "Q":  [
+                           "canary-single trigger"
+                       ]
+             }
+}
