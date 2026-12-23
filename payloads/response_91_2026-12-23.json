@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-12-23T11:00:00Z",
+  "email": "lab@example.com",
+  "data": {
+    "Trigger file for control PR": [
+      "Control: unmodified scripts, expect NOCANARY in the canary check step."
+    ]
+  }
+}
